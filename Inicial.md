@@ -1,2 +1,2 @@
-## Bem vindo ao hyperp-app-apresentacao wiki!
+## Bem vindo ao HyperP wiki!
 
