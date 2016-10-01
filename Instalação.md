@@ -10,6 +10,6 @@ O software está disponível em nossa página, siga o procedimento para instala�
 
 4. Com o smartfone entre no site www.hyperp.com.br/download, e baixe o software HyperP_Apresentador ou HyperP_Publico. 
 
-5. Após download execute no seu aparelho. É necessário já ter alterado a permissão do aparelho para que instale o aplicativo.
+5. Após download execute no seu aparelho. É necessário já ter alterado a permissão do aparelho para que instale o aplicativo. [Liberar Android](https://github.com/AndreNDarcie/hyperp-app-apresentacao/wiki/Liberar-instala%C3%A7%C3%A3o-Android)
 
 
