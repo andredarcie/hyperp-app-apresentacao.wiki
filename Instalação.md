@@ -12,4 +12,7 @@ O software está disponível em nossa página, siga o procedimento para instala�
 
 5. Após download execute no seu aparelho. É necessário já ter alterado a permissão do aparelho para que instale o aplicativo. [Liberar Android](https://github.com/AndreNDarcie/hyperp-app-apresentacao/wiki/Liberar-instala%C3%A7%C3%A3o-Android)
 
+6. Para a interação do aplicativo com o sistema de apresentação é necessário que ambos estejam na mesma rede.
+
+
 
